@@ -25,7 +25,7 @@ in the summer with the following courses:
 
 - [Mathematical Statistics](files/static/mathstat-lmu-2024.pdf)
 - [Statistical Learning Theory](files/static/slt-2024.pdf)
-- [Lineare Algebra (German)](files/static/linalg-2024.pdf)
+- [Lineare Algebra (German)](files/static/linalg-2027.pdf)
 - [Statistics for Astronomy and Physics students](files/static/stan-2020.pdf)
 
 ---
